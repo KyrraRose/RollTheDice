@@ -12,7 +12,7 @@ public class RollTheDice {
 
 
         System.out.println("Roll the dice!");
-        for (int i = 0;i<=100;i++){
+        for (int i = 1;i<=100;i++){
            int roll1 = dice.rollD6();
            int roll2 = dice.rollD6();
            int sumDice = roll1 + roll2;
